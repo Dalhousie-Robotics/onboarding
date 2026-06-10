@@ -5,6 +5,7 @@ Add your row when you complete onboarding. Open a PR to this file as your first 
 | Name | GitHub | Joined |
 |---|---|---|
 | Pete Christie (Lead) | petechristiee | 2026-04 |
+| Dharshaan Murari | dmurari7 | 2026-05 |
 
 <!-- Instructions:
   1. Add a new row with your name, GitHub username, and the month you joined.
